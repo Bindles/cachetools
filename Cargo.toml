@@ -1,0 +1,13 @@
+[package]
+name = "cachetools"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.89"
+license = "MIT"
+authors = ["Bindles"]
+description = "Bounded caches (FIFO, LRU, LFU, MRU, RR, TTL) shaped like cachetools."
+repository = "https://github.com/Bindles/cachetools"
+homepage = "https://bindles-rust-ports-7k5h3q.freebuff.site/docs/cachetools"
+readme = "README.md"
+keywords = ["rustports", "rust", "python"]
+categories = ["development-tools"]
